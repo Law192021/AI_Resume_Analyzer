@@ -1,0 +1,30 @@
+{
+    "success": false,
+    "error": "Validation failed after 3 attempts",
+    "attempts": [
+        {
+            "attempt": 1,
+            "status": "validation error",
+            "error": "Experience mismatch: original resume says 60, but extracted value is 0.",
+            "prompt_tokens": 172,
+            "completion_tokens": 51,
+            "total_tokens": 223
+        },
+        {
+            "attempt": 2,
+            "status": "validation error",
+            "error": "Experience mismatch: original resume says 60, but extracted value is 0.",
+            "prompt_tokens": 272,
+            "completion_tokens": 51,
+            "total_tokens": 323
+        },
+        {
+            "attempt": 3,
+            "status": "validation error",
+            "error": "Experience mismatch: original resume says 60, but extracted value is 20.",
+            "prompt_tokens": 372,
+            "completion_tokens": 51,
+            "total_tokens": 423
+        }
+    ]
+}
