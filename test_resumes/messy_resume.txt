@@ -1,0 +1,5 @@
+John Smith
+Python Developer
+Skills: Python, SQL, Machine Learning
+Experience: 60 years
+Education: Bachelor Degree
