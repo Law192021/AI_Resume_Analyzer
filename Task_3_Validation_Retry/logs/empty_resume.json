@@ -7,24 +7,24 @@
             "status": "validation error",
             "error": "Resume is empty. No information can be extracted.",
             "prompt_tokens": 147,
-            "completion_tokens": 100,
-            "total_tokens": 247
+            "completion_tokens": 96,
+            "total_tokens": 243
         },
         {
             "attempt": 2,
             "status": "validation error",
             "error": "Resume is empty. No information can be extracted.",
-            "prompt_tokens": 290,
+            "prompt_tokens": 286,
             "completion_tokens": 47,
-            "total_tokens": 337
+            "total_tokens": 333
         },
         {
             "attempt": 3,
             "status": "validation error",
             "error": "Resume is empty. No information can be extracted.",
-            "prompt_tokens": 380,
+            "prompt_tokens": 376,
             "completion_tokens": 47,
-            "total_tokens": 427
+            "total_tokens": 423
         }
     ]
 }

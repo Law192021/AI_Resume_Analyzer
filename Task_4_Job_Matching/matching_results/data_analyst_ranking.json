@@ -50,7 +50,7 @@
             "Machine Learning",
             "Power BI"
         ],
-        "reasoning": "The candidate has relevant skills such as Python, SQL, and statistics, which are required for the Data Analyst position. However, the candidate is missing skills like Excel, Power BI, and Machine Learning, which are also required. The candidate's years of experience (3 years) also meets the minimum requirement of 1+ years. The candidate's strengths in problem-solving skills and technical knowledge are also relevant to the position.",
+        "reasoning": "The candidate has relevant skills such as Python, SQL, and Data Analysis, which are required for the job. However, they lack skills in Excel, Power BI, and Machine Learning, which are also required. The candidate's years of experience (3 years) meet the minimum requirement of 1+ years. The candidate's strengths in technical and problem-solving skills are also relevant to the job.",
         "second_score": 60,
         "consistent": true
     },
@@ -127,7 +127,7 @@
             "SQL",
             "Statistics"
         ],
-        "reasoning": "The candidate's resume does not match the job description. The candidate's skills are related to web development (HTML, CSS, JavaScript, React), while the job description requires skills related to data analysis and business intelligence (Python, SQL, Excel, Power BI, Data Analysis, Statistics). The candidate's experience and responsibilities also do not align with the job description.",
+        "reasoning": "The candidate's resume does not match the job description. The candidate's skills are related to web development (HTML, CSS, JavaScript, React), while the job description requires skills related to data analysis (Python, SQL, Excel, Power BI, Data Analysis, Statistics). The candidate's experience and responsibilities also do not align with the job description.",
         "second_score": 0,
         "consistent": true
     },
