@@ -1,0 +1,9 @@
+
+James Miller
+Professional Resume
+Skills: Java, Spring Boot, MySQL
+Years of Experience: 3
+Education: Bachelor Degree
+Profile: Motivated professional with technical
+knowledge and problem-solving skills.
+Interested in learning new technologies.
