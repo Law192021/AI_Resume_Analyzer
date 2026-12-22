@@ -1,4 +1,4 @@
-import fitz
+import pymupdf
 import re
 from pathlib import Path
 def clean_text(text):
@@ -21,7 +21,7 @@ def read_resume(path):
     if not path.exists():
         raise FileNotFoundError("File not found")
     if path.suffix.lower() == ".pdf":
-        doc = fitz.open(path)
+        doc = pymupdf.open(path)
         text = ""
         for page in doc:
             text += page.get_text() + "\n"
