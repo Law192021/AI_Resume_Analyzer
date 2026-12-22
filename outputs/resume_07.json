@@ -1,0 +1,17 @@
+{
+    "candidate_name": "James Miller",
+    "skills": [
+        "Java",
+        "Spring Boot",
+        "MySQL"
+    ],
+    "years_of_experience": 3,
+    "education": [
+        "Bachelor Degree"
+    ],
+    "strengths": [
+        "technical",
+        "problem-solving"
+    ],
+    "gaps": []
+}

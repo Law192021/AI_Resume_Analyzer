@@ -1,0 +1,18 @@
+{
+    "candidate_name": "Sarah Lee",
+    "skills": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "React"
+    ],
+    "years_of_experience": 5,
+    "education": [
+        "Bachelor Degree"
+    ],
+    "strengths": [
+        "technical",
+        "problem-solving"
+    ],
+    "gaps": []
+}
