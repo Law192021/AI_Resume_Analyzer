@@ -1,0 +1,17 @@
+Job Title: Data Analyst
+
+Required Skills:
+- Python
+- SQL
+- Excel
+- Power BI
+- Data Analysis
+- Statistics
+
+Experience: 1+ years
+
+Responsibilities:
+- Analyze datasets.
+- Create reports and dashboards.
+- Identify data trends.
+- Prepare business insights.
