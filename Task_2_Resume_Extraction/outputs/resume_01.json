@@ -1,12 +1,11 @@
 {
-    "candidate_name": "Sarah Lee",
+    "candidate_name": "John Smith",
     "skills": [
-        "HTML",
-        "CSS",
-        "JavaScript",
-        "React"
+        "Python",
+        "SQL",
+        "Machine Learning"
     ],
-    "years_of_experience": 5,
+    "years_of_experience": 3,
     "education": [
         "Bachelor Degree"
     ],

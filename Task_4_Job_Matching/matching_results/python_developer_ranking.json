@@ -1,0 +1,147 @@
+[
+    {
+        "resume": "resume_01.json",
+        "job": "python_developer",
+        "match_score": 80,
+        "matched_skills": [
+            "Machine Learning",
+            "Python",
+            "SQL"
+        ],
+        "missing_skills": [
+            "FastAPI",
+            "Git",
+            "REST API"
+        ],
+        "reasoning": "The candidate has relevant skills for the job, including Python, SQL, and Machine Learning. However, they are missing FastAPI, REST API, and Git, which are also required skills. The candidate's years of experience (3 years) also meet the job's experience requirement (2+ years). The candidate's strengths in technical and problem-solving skills are also relevant to the job.",
+        "second_score": 80,
+        "consistent": true
+    },
+    {
+        "resume": "resume_06.json",
+        "job": "python_developer",
+        "match_score": 80,
+        "matched_skills": [
+            "Python",
+            "SQL"
+        ],
+        "missing_skills": [
+            "FastAPI",
+            "Git",
+            "Machine Learning",
+            "REST API"
+        ],
+        "reasoning": "The candidate has relevant skills for the job, including Python and SQL. However, the job description requires additional skills such as Machine Learning, FastAPI, and Git, which are not mentioned in the resume. The candidate's experience and responsibilities also align with the job requirements, but the missing skills significantly reduce the match score.",
+        "second_score": 80,
+        "consistent": true
+    },
+    {
+        "resume": "resume_03.json",
+        "job": "python_developer",
+        "match_score": 60,
+        "matched_skills": [
+            "Python",
+            "SQL"
+        ],
+        "missing_skills": [
+            "FastAPI",
+            "Git",
+            "Machine Learning",
+            "REST API"
+        ],
+        "reasoning": "The candidate has relevant skills in SQL and Python, which are required for the job. However, the candidate is missing skills in Machine Learning, FastAPI, REST API, and Git, which are also required for the job. The candidate's experience is also relevant, but the job description requires 2+ years of experience, which the candidate has. The candidate's strengths in problem-solving skills are not directly related to the job description.",
+        "second_score": 60,
+        "consistent": true
+    },
+    {
+        "resume": "resume_08.json",
+        "job": "python_developer",
+        "match_score": 60,
+        "matched_skills": [
+            "Machine Learning",
+            "Python"
+        ],
+        "missing_skills": [
+            "FastAPI",
+            "Git",
+            "REST API",
+            "SQL"
+        ],
+        "reasoning": "The candidate has relevant skills in Python and Machine Learning, but lacks experience in SQL, FastAPI, REST API, and Git, which are required for the job. The candidate's experience is also below the required 2+ years.",
+        "second_score": 60,
+        "consistent": true
+    },
+    {
+        "resume": "resume_05.json",
+        "job": "python_developer",
+        "match_score": 50,
+        "matched_skills": [
+            "Python"
+        ],
+        "missing_skills": [
+            "FastAPI",
+            "Git",
+            "Machine Learning",
+            "REST API",
+            "SQL"
+        ],
+        "reasoning": "The candidate has the required skill of Python, but lacks other essential skills for the job description. The candidate's experience and responsibilities also do not match the job description's requirements.",
+        "second_score": 50,
+        "consistent": true
+    },
+    {
+        "resume": "resume_04.json",
+        "job": "python_developer",
+        "match_score": 40,
+        "matched_skills": [
+            "AWS",
+            "Cloud Computing",
+            "Python"
+        ],
+        "missing_skills": [
+            "FastAPI",
+            "Git",
+            "Machine Learning",
+            "REST API",
+            "SQL"
+        ],
+        "reasoning": "The candidate has relevant skills such as Python, AWS, and Cloud Computing. However, the job description requires additional skills like SQL, Machine Learning, and Git, which are not present in the resume. The candidate's experience and strengths are also not explicitly mentioned in the job description.",
+        "second_score": 60,
+        "consistent": false
+    },
+    {
+        "resume": "resume_02.json",
+        "job": "python_developer",
+        "match_score": 0,
+        "matched_skills": [],
+        "missing_skills": [
+            "FastAPI",
+            "Git",
+            "Machine Learning",
+            "Python",
+            "REST API",
+            "SQL"
+        ],
+        "reasoning": "The candidate's skills do not match the required skills for the job. The candidate has experience in web development, but the job requires Python development experience. The candidate's skills are more related to front-end development (HTML, CSS, JavaScript, React) rather than back-end development (Python, SQL, Machine Learning, FastAPI, REST API, Git).",
+        "second_score": 0,
+        "consistent": true
+    },
+    {
+        "resume": "resume_07.json",
+        "job": "python_developer",
+        "match_score": 0,
+        "matched_skills": [],
+        "missing_skills": [
+            "FastAPI",
+            "Git",
+            "Java",
+            "Machine Learning",
+            "MySQL",
+            "REST API",
+            "Spring Boot"
+        ],
+        "reasoning": "The candidate's resume does not match the job description. The candidate has experience in Java, Spring Boot, and MySQL, which are not required skills for the job. The candidate also lacks experience in Python, SQL, Machine Learning, FastAPI, REST API, and Git, which are essential skills for the job.",
+        "second_score": 0,
+        "consistent": true
+    }
+]

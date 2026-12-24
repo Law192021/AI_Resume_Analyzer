@@ -1,0 +1,30 @@
+{
+    "success": false,
+    "error": "Validation failed after 3 attempts",
+    "attempts": [
+        {
+            "attempt": 1,
+            "status": "validation error",
+            "error": "Resume is empty. No information can be extracted.",
+            "prompt_tokens": 147,
+            "completion_tokens": 96,
+            "total_tokens": 243
+        },
+        {
+            "attempt": 2,
+            "status": "validation error",
+            "error": "Resume is empty. No information can be extracted.",
+            "prompt_tokens": 286,
+            "completion_tokens": 47,
+            "total_tokens": 333
+        },
+        {
+            "attempt": 3,
+            "status": "validation error",
+            "error": "Resume is empty. No information can be extracted.",
+            "prompt_tokens": 376,
+            "completion_tokens": 47,
+            "total_tokens": 423
+        }
+    ]
+}

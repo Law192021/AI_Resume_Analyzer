@@ -1,0 +1,13 @@
+Name: John Smith
+Role: Python Developer
+Experience: 3 years
+
+Skills:
+Python
+SQL
+Machine Learning
+Data Analysis
+
+Professional Summary:
+Python Developer with 3 years of experience in Python programming,
+SQL queries, machine learning projects and software development.

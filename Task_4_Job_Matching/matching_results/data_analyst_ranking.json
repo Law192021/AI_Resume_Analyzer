@@ -1,0 +1,151 @@
+[
+    {
+        "resume": "resume_06.json",
+        "job": "data_analyst",
+        "match_score": 80,
+        "matched_skills": [
+            "Data Analysis",
+            "Power BI",
+            "Python",
+            "SQL",
+            "Statistics"
+        ],
+        "missing_skills": [
+            "Excel"
+        ],
+        "reasoning": "The candidate has relevant skills for the job, including Python, SQL, and Power BI. However, the job description requires Excel, which is not listed in the candidate's skills. The candidate also has 4 years of experience, which meets the minimum requirement. The matched skills are all relevant to the job description, and the missing skill is a required skill not found in the candidate's resume.",
+        "second_score": 80,
+        "consistent": true
+    },
+    {
+        "resume": "resume_03.json",
+        "job": "data_analyst",
+        "match_score": 70,
+        "matched_skills": [
+            "Data Analysis",
+            "Excel",
+            "SQL",
+            "Statistics"
+        ],
+        "missing_skills": [
+            "Power BI",
+            "Python"
+        ],
+        "reasoning": "The candidate has relevant skills such as SQL, Excel, and Data Analysis, which match the required skills. However, they are missing Python and Power BI, which are also required. The candidate's experience of 2 years is above the required 1 year, but the job description also mentions required experience, so this is not a major issue. The candidate's strengths, such as problem-solving skills, are not directly related to the job description, but they are still a positive aspect of the resume.",
+        "second_score": 70,
+        "consistent": true
+    },
+    {
+        "resume": "resume_01.json",
+        "job": "data_analyst",
+        "match_score": 60,
+        "matched_skills": [
+            "Data Analysis",
+            "Python",
+            "SQL",
+            "Statistics"
+        ],
+        "missing_skills": [
+            "Excel",
+            "Machine Learning",
+            "Power BI"
+        ],
+        "reasoning": "The candidate has relevant skills such as Python, SQL, and Data Analysis, which are required for the job. However, they lack skills in Excel, Power BI, and Machine Learning, which are also required. The candidate's years of experience (3 years) meet the minimum requirement of 1+ years. The candidate's strengths in technical and problem-solving skills are also relevant to the job.",
+        "second_score": 60,
+        "consistent": true
+    },
+    {
+        "resume": "resume_04.json",
+        "job": "data_analyst",
+        "match_score": 40,
+        "matched_skills": [
+            "Data Analysis",
+            "Python",
+            "Statistics"
+        ],
+        "missing_skills": [
+            "AWS",
+            "Cloud Computing",
+            "Excel",
+            "Java",
+            "Motivated",
+            "Power BI",
+            "SQL",
+            "problem-solving",
+            "technical"
+        ],
+        "reasoning": "The candidate has relevant skills like Python, Data Analysis, and Statistics, but lacks experience in SQL, Excel, and Power BI, which are essential for the Data Analyst role. The candidate's experience is also below the required 1+ years. Additionally, the candidate's skills in Cloud Computing, AWS, and Java are not relevant to the job description.",
+        "second_score": 40,
+        "consistent": true
+    },
+    {
+        "resume": "resume_05.json",
+        "job": "data_analyst",
+        "match_score": 40,
+        "matched_skills": [
+            "Python"
+        ],
+        "missing_skills": [
+            "Data Analysis",
+            "Excel",
+            "Power BI",
+            "SQL",
+            "Statistics"
+        ],
+        "reasoning": "The candidate has Python as a skill, but the job description requires 5 additional skills that are not present in the resume. The candidate has 0 years of experience, which is less than the required 1+ years. The resume does not mention any experience in data analysis, reporting, or business insights, which are key responsibilities of the job.",
+        "second_score": 40,
+        "consistent": true
+    },
+    {
+        "resume": "resume_08.json",
+        "job": "data_analyst",
+        "match_score": 40,
+        "matched_skills": [
+            "Data Analysis",
+            "Python"
+        ],
+        "missing_skills": [
+            "Excel",
+            "Power BI",
+            "SQL",
+            "Statistics"
+        ],
+        "reasoning": "The candidate has relevant skills like Python and Data Analysis, but lacks essential skills like SQL, Excel, and Power BI, which are crucial for a Data Analyst role. The candidate's experience (1+ years) is also a requirement, but it's not explicitly mentioned in the resume.",
+        "second_score": 40,
+        "consistent": true
+    },
+    {
+        "resume": "resume_02.json",
+        "job": "data_analyst",
+        "match_score": 0,
+        "matched_skills": [],
+        "missing_skills": [
+            "Data Analysis",
+            "Excel",
+            "Power BI",
+            "Python",
+            "SQL",
+            "Statistics"
+        ],
+        "reasoning": "The candidate's resume does not match the job description. The candidate's skills are related to web development (HTML, CSS, JavaScript, React), while the job description requires skills related to data analysis (Python, SQL, Excel, Power BI, Data Analysis, Statistics). The candidate's experience and responsibilities also do not align with the job description.",
+        "second_score": 0,
+        "consistent": true
+    },
+    {
+        "resume": "resume_07.json",
+        "job": "data_analyst",
+        "match_score": 0,
+        "matched_skills": [],
+        "missing_skills": [
+            "Data Analysis",
+            "Excel",
+            "Power BI",
+            "Python",
+            "SQL",
+            "Statistics"
+        ],
+        "reasoning": "The candidate's resume does not match the job description. The candidate's skills do not include Python, SQL, Excel, Power BI, Data Analysis, and Statistics, which are all required skills for the Data Analyst position. The candidate's experience and responsibilities also do not align with the job description.",
+        "second_score": 0,
+        "consistent": true
+    }
+]
