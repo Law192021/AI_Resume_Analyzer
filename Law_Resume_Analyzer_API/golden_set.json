@@ -1,0 +1,34 @@
+[
+  {
+    "resume": "John has 3 years experience in Python, SQL and Machine Learning.",
+    "expected_skills": ["Python", "SQL", "Machine Learning"]
+  },
+  {
+    "resume": "Sarah is a web developer skilled in HTML, CSS and JavaScript.",
+    "expected_skills": ["HTML", "CSS", "JavaScript"]
+  },
+  {
+    "resume": "David works with Python, Excel and Power BI for data analysis.",
+    "expected_skills": ["Python", "Excel", "Power BI"]
+  },
+  {
+    "resume": "Emily has experience in Java, AWS and Docker.",
+    "expected_skills": ["Java", "AWS", "Docker"]
+  },
+  {
+    "resume": "Michael knows C++, Git and Linux.",
+    "expected_skills": ["C++", "Git", "Linux"]
+  },
+  {
+    "resume": "Alex specializes in SQL, Tableau and Statistics.",
+    "expected_skills": ["SQL", "Tableau", "Statistics"]
+  },
+  {
+    "resume": "Priya has skills in Python, TensorFlow and Deep Learning.",
+    "expected_skills": ["Python", "TensorFlow", "Deep Learning"]
+  },
+  {
+    "resume": "Robert works with React, Node.js and MongoDB.",
+    "expected_skills": ["React", "Node.js", "MongoDB"]
+  }
+]
